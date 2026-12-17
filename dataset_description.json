@@ -1,0 +1,26 @@
+{
+  "Name": "EEG_FAMvs.IMW",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Authors": [
+    "Alessio Matiz",
+    "Alessio Fasolo",
+    "Paola Perrin"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "MNE-BIDS",
+      "Version": "0.21.0",
+      "CodeURL": "https://mne.tools/mne-bids/"
+    }
+  ],
+  "License": "CC0-1.0",
+  "SourceDatasets": [
+    {
+      "DOI": "10.12751/g-node.c8de9a",
+      "URL": "https://gin.g-node.org/muec79/EEG_FAMvs.IMW",
+      "Version": "1.0"
+    }
+  ],
+  "Version": "1.0.0"
+}

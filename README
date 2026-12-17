@@ -1,0 +1,5 @@
+# EEG_FAMvs.IMW
+
+EEG recordings of 32 subjects during performance of focused attention mindfulness meditation and instructed mind wandering. 64 channels, 250 Hz, 3424s average duration. Source: https://gin.g-node.org/muec79/EEG_FAMvs.IMW, DOI 10.12751/g-node.c8de9a, Licence CC0-1.0.
+
+This BIDS dataset contains 12 recordings from 12 subjects, 11.4 h total.
