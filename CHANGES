@@ -1,2 +1,8 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Expanded the dataset title with the primary-paper citation, added the institutional ethics approval, and added the Matiz et al. (2019) DOI to ReferencesAndLinks and HowToAcknowledge.
+  - Bumped the dataset version to 1.0.1 and documented the 12-recording/12-subject upstream scope in README.md.
+  - Removed recording date/timestamp fields from all 12 BrainVision .vmrk New Segment markers; all *_scans.tsv acq_time values remain n/a.
+  - Added the byte-exact official NEMAR CC0-1.0 LICENSE and reconciled the README and directory layout.
+
+1.0.0	2026-12-17
   - Initial BIDS conversion from https://gin.g-node.org/muec79/EEG_FAMvs.IMW (10.12751/g-node.c8de9a).

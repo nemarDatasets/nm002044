@@ -9,19 +9,19 @@ DataFile=sub-10_task-rest_eeg.eeg
 ; <Size in data points>, <Channel number (0 = marker is related to all channels)>
 ; Fields are delimited by commas, some fields might be omitted (empty).
 ; Commas in type or description text are coded as "\1".
-Mk1=New Segment,,1,1,0,20151111171030596672
+Mk1=New Segment,,1,1,0
 Mk2=Comment,mtt r,1071,1,0
-Mk3=New Segment,,103486,1,0,20151111171826303063
+Mk3=New Segment,,103486,1,0
 Mk4=Comment,musica,104116,1,0
-Mk5=New Segment,,206796,1,0,20151111173007080049
+Mk5=New Segment,,206796,1,0
 Mk6=Comment,mtt r sep,207216,1,0
-Mk7=New Segment,,311016,1,0,20151111173758006376
+Mk7=New Segment,,311016,1,0
 Mk8=Comment,musica sep,311541,1,0
-Mk9=New Segment,,415246,1,0,20151111174943218695
+Mk9=New Segment,,415246,1,0
 Mk10=Comment,mtt,415641,1,0
-Mk11=New Segment,,518836,1,0,20151111175853938846
+Mk11=New Segment,,518836,1,0
 Mk12=Comment,mns,519101,1,0
-Mk13=New Segment,,623281,1,0,20151111180943874215
+Mk13=New Segment,,623281,1,0
 Mk14=Comment,mtt sep,624001,1,0
-Mk15=New Segment,,727441,1,0,20151111181737900584
+Mk15=New Segment,,727441,1,0
 Mk16=Comment,mns sep,727771,1,0
