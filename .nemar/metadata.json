@@ -1,11 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
+  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW), originally reported by Matiz et al. (2019). This release includes 12 of the 32 original participants, with 64-channel EEG sampled at 250 Hz and totaling 11.4 hours. FAM and IMW segments are annotated in the events files of each recording.",
+  "license": "CC0-1.0",
+  "dataset_type": "raw",
   "authors": {
-    "Alessio Matiz": {},
+    "Alessio Matiz": {
+      "orcid": "0000-0001-6785-3102"
+    },
     "Alessio Fasolo": {},
     "Paola Perrin": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+    },
+    {
+      "term": "focused attention"
+    },
+    {
+      "term": "mind wandering"
+    },
+    {
+      "term": "eye movements"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.12751/g-node.c8de9a",
@@ -21,16 +47,18 @@
       "identifier": "https://nemar.org/dataset/nm002044",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0210862",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "EEG_FAMvs.IMW",
-  "license": "CC0-1.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.20 GB (26 files)"
   ],
@@ -43,30 +71,6 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "EEG recordings from participants performing focused attention mindfulness meditation and instructed mind wandering. The data were recorded with 64 channels at 250 Hz, with an average session duration of about 3424 s. This BIDS release contains 12 recordings from 12 subjects (about 11.4 hours in total), converted from the original deposit on GIN G-Node.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "mindfulness meditation"
-    },
-    {
-      "term": "focused attention"
-    },
-    {
-      "term": "mind wandering"
-    },
-    {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    }
-  ],
-  "source_hash": "83618ef69047359bef6c692e42274829580d5e8a5f66c25526bc75aa83332107"
+  "methods_description": "64-channel EEG recorded at 250 Hz during rest-type sessions containing focused-attention meditation and instructed mind wandering segments, marked in events.tsv files. Participants gave written informed consent, and the study was approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine.",
+  "source_hash": "5967674827e41827717c8962e70716bb1b997e446b5482b31f37b08f1eeb0f26"
 }
