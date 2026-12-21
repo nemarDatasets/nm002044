@@ -1,3 +1,6 @@
+1.0.2	2026-12-21
+  - Formatted EthicsApprovals as a BIDS array in dataset_description.json and bumped Version.
+
 1.0.1	2026-12-20
   - Expanded the dataset title with the primary-paper citation, added the institutional ethics approval, and added the Matiz et al. (2019) DOI to ReferencesAndLinks and HowToAcknowledge.
   - Bumped the dataset version to 1.0.1 and documented the 12-recording/12-subject upstream scope in README.md.

@@ -15,7 +15,9 @@
     }
   ],
   "License": "CC0-1.0",
-  "EthicsApprovals": "All procedures performed in studies involving human participants were in accordance with the ethical standards of the institutional and/or national research committee and with the 1964 Helsinki declaration and its later amendments or comparable ethical standards, and the study procedures were approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine. Written informed consent was obtained from all participants.",
+  "EthicsApprovals": [
+    "All procedures performed in studies involving human participants were in accordance with the ethical standards of the institutional and/or national research committee and with the 1964 Helsinki declaration and its later amendments or comparable ethical standards, and the study procedures were approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine. Written informed consent was obtained from all participants."
+  ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1371/journal.pone.0210862"
   ],
@@ -27,5 +29,5 @@
       "Version": "1.0"
     }
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2"
 }
