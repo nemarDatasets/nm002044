@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW), originally reported by Matiz et al. (2019). This release includes 12 of the 32 original participants, with 64-channel EEG sampled at 250 Hz and totaling 11.4 hours. FAM and IMW segments are annotated in the events files of each recording.",
+  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW), originally reported by Matiz et al. (2019). This release includes 12 of the 32 original participants, with 64-channel EEG sampled at 250 Hz and about 11.4 hours of data in total. FAM and IMW segments are annotated in the events files.",
+  "methods_description": "64-channel EEG recorded at 250 Hz during rest-type sessions containing focused-attention meditation and instructed mind wandering segments, marked in events.tsv files. Participants gave written informed consent, and the study was approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -17,10 +18,7 @@
       "term": "EEG"
     },
     {
-      "term": "Mindfulness",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+      "term": "mindfulness meditation"
     },
     {
       "term": "focused attention"
@@ -30,6 +28,11 @@
     },
     {
       "term": "eye movements"
+    },
+    {
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     }
   ],
   "related_identifiers": [
@@ -71,6 +74,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "methods_description": "64-channel EEG recorded at 250 Hz during rest-type sessions containing focused-attention meditation and instructed mind wandering segments, marked in events.tsv files. Participants gave written informed consent, and the study was approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine.",
-  "source_hash": "5967674827e41827717c8962e70716bb1b997e446b5482b31f37b08f1eeb0f26"
+  "source_hash": "71a77e5df4f1cd0a82681115ad133367763082568222f1764694ee0eee1e6e2e"
 }
