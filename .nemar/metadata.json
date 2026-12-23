@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW), originally reported by Matiz et al. (2019). This release includes 12 of the 32 original participants, with 64-channel EEG sampled at 250 Hz and about 11.4 hours of data in total. FAM and IMW segments are annotated in the events files.",
-  "methods_description": "64-channel EEG recorded at 250 Hz during rest-type sessions containing focused-attention meditation and instructed mind wandering segments, marked in events.tsv files. Participants gave written informed consent, and the study was approved by the Ethics Committee of Azienda Ospedaliera Universitaria 'Santa Maria della Misericordia' in Udine.",
+  "description": "EEG recordings from a GIN release of Matiz et al. (2019) comparing focused-attention mindfulness meditation (FAM) with instructed mind wandering (IMW). Twelve recordings each contain two simultaneously recorded participants (32 channels per person, 64 in total, sampled at 250 Hz), for 24 participants in this subset. The BIDS task label is rest, and upstream marker comments are stored in the events files.",
+  "methods_description": "Two participants were recorded simultaneously in each session, with 32 EEG channels per person (64 per file) sampled at 250 Hz. Upstream markers are provided as event comments. Participants gave written informed consent, and the study was approved by the ethics committee of Azienda Ospedaliera Universitaria Santa Maria della Misericordia in Udine.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,7 +18,10 @@
       "term": "EEG"
     },
     {
-      "term": "mindfulness meditation"
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     },
     {
       "term": "focused attention"
@@ -27,12 +30,10 @@
       "term": "mind wandering"
     },
     {
-      "term": "eye movements"
+      "term": "hyperscanning"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "eye movements"
     }
   ],
   "related_identifiers": [
@@ -74,5 +75,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "71a77e5df4f1cd0a82681115ad133367763082568222f1764694ee0eee1e6e2e"
+  "source_hash": "3d19bc4ac807d72bbd9436a76a1b1103a7f6b459b3dec67a6e0bd89e6da35685"
 }
