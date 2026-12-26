@@ -1,5 +1,5 @@
 1.0.0	2026-12-26
-  - Added a dataset citation and instructions for checking the source title and CC0 dedication at the exact GIN commit. Regenerated the NeuralReport summary for the individual recordings.
+  - Added a dataset citation and instructions for checking the source title and CC0-1.0 dedication at the exact GIN commit. Regenerated the NeuralReport summary for the individual recordings.
   - Expanded both task names in the heading and quality report, distinguished the GIN repository title from the study description, and linked the upstream license. The earlier 1.0.1 heading referred to a private draft.
   - Prepared the initial release from GIN commit 5811bd271107a84553f5b6977d630419594f9d36. The 12 paired recordings yield 24 individual BrainVision recordings.
   - Aligned the release number in dataset_description.json and CHANGES and refreshed the quality report.
