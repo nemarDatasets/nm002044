@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "EEG recordings from a GIN release of Matiz et al. (2019) comparing focused-attention mindfulness meditation (FAM) with instructed mind wandering (IMW). Twelve recordings each contain two simultaneously recorded participants (32 channels per person, 64 in total, sampled at 250 Hz), for 24 participants in this subset. The BIDS task label is rest, and upstream marker comments are stored in the events files.",
-  "methods_description": "Two participants were recorded simultaneously in each session, with 32 EEG channels per person (64 per file) sampled at 250 Hz. Upstream markers are provided as event comments. Participants gave written informed consent, and the study was approved by the ethics committee of Azienda Ospedaliera Universitaria Santa Maria della Misericordia in Udine.",
+  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) versus instructed mind wandering (IMW), based on the upstream GIN release of Matiz et al. (2019). The dataset contains 12 dual-participant recordings, each with 64 channels (32 per person) sampled at 250 Hz, covering 24 participants. Event markers from the original acquisition are included.",
+  "methods_description": "Simultaneous EEG was recorded from pairs of participants, with 32 channels per person, at a 250 Hz sampling rate. Upstream marker comments are retained in the events files, and the BIDS task label is 'rest'.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,10 +18,7 @@
       "term": "EEG"
     },
     {
-      "term": "Mindfulness",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+      "term": "mindfulness meditation"
     },
     {
       "term": "focused attention"
@@ -30,10 +27,14 @@
       "term": "mind wandering"
     },
     {
-      "term": "hyperscanning"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "eye movements"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -75,5 +76,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "3d19bc4ac807d72bbd9436a76a1b1103a7f6b459b3dec67a6e0bd89e6da35685"
+  "source_hash": "33eb2b752151b0906f62177e8d33abe5626c0eef5fc2c1088adc004e4cb80dfe"
 }
