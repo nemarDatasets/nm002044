@@ -3,9 +3,7 @@
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
-    "Alessio Matiz",
-    "Alessio Fasolo",
-    "Paola Perrin"
+    "Alessio Matiz"
   ],
   "GeneratedBy": [
     {
@@ -28,5 +26,5 @@
       "Version": "5811bd271107a84553f5b6977d630419594f9d36"
     }
   ],
-  "Version": "1.1.0"
+  "Version": "1.1.1"
 }

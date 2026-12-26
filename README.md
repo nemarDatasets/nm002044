@@ -33,7 +33,7 @@ BrainAmp MR amplifier (Brain Products) with BrainVision Recorder, a BrainCap wit
 
 ## Source
 
-Upstream repository: https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The first part of the dataset title is the upstream repository name and the rest is taken from its description.
+Upstream repository: https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`; the full author list of the study is in the paper. The first part of the dataset title is the upstream repository name and the rest is taken from its description.
 
 ## Ethics
 

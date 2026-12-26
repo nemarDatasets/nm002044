@@ -1,3 +1,8 @@
+1.1.1	2026-12-26
+  - Corrected Authors to Alessio Matiz, the only creator shown by the upstream repository. Two names listed earlier had no support in the repository or the paper and were removed.
+  - Corrected RecordingDuration in the 24 EEG sidecars, which was one sample (0.004 s) short.
+  - Removed a source DOI that does not resolve from the 1.0.0 entry below.
+
 1.1.0	2026-12-26
   - Split the 12 two-person recordings into 24 single-person subjects. Sample values are unchanged.
   - Typed the EOG and ECG channels correctly and added reference, amplifier, cap, line frequency and filter details to the EEG sidecars.
@@ -21,4 +26,4 @@
   - Added the byte-exact official NEMAR CC0-1.0 LICENSE and reconciled the README and directory layout.
 
 1.0.0	2026-12-17
-  - Initial BIDS conversion from https://gin.g-node.org/muec79/EEG_FAMvs.IMW (10.12751/g-node.c8de9a).
+  - Initial BIDS conversion from https://gin.g-node.org/muec79/EEG_FAMvs.IMW.
