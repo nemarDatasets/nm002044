@@ -37,3 +37,7 @@ derivatives/neuralreport/
 ```
 
 Only the top-level files, `sub-01/` through `sub-12/`, and `derivatives/neuralreport/` exist in this repository; no conversion scripts or raw source directories are included.
+
+## License
+
+Upstream GIN license file: https://gin.g-node.org/muec79/EEG_FAMvs.IMW/raw/master/LICENSE
