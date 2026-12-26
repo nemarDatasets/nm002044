@@ -38,7 +38,7 @@ The 24 recordings in this release omit acquisition dates and clock times from Br
 
 ## Source
 
-Upstream repository at https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`. The full author list of the study is in the paper. The source title is `EEG_FAMvs.IMW`. The heading expands the two task abbreviations using the study protocol.
+Alessio Matiz, [EEG_FAMvs.IMW](https://gin.g-node.org/muec79/EEG_FAMvs.IMW), GIN, commit `5811bd271107a84553f5b6977d630419594f9d36` (12 October 2018). The [paper’s Data Availability statement](https://doi.org/10.1371/journal.pone.0210862) points to this repository. The [source README](https://gin.g-node.org/muec79/EEG_FAMvs.IMW/raw/master/README.md) gives the short title above and describes the 32-person study. The BIDS title spells out both tasks. The 12 pairs available in that commit account for 24 of the 32 participants.
 
 ## Ethics
 
@@ -48,7 +48,14 @@ Quoted from Matiz et al. (2019), https://doi.org/10.1371/journal.pone.0210862:
 
 ## License
 
-CC0-1.0, as in the upstream license file https://gin.g-node.org/muec79/EEG_FAMvs.IMW/raw/master/LICENSE. See [LICENSE](LICENSE).
+The [GIN license](https://gin.g-node.org/muec79/EEG_FAMvs.IMW/raw/master/LICENSE) begins “Creative Commons CC0 1.0 Universal”. The corresponding SPDX identifier is `CC0-1.0`. This distribution includes the [standard CC0 text](LICENSE).
+
+The README and license links above follow the master branch. To verify the title and license at the exact revision used here, run these commands in a Git clone of the source repository.
+
+```sh
+git show 5811bd271107a84553f5b6977d630419594f9d36:README.md
+git show 5811bd271107a84553f5b6977d630419594f9d36:LICENSE
+```
 
 ## Quality report
 
