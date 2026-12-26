@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "Raw EEG recordings from 24 participants who performed focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs with a shared 64-channel setup, yielding 29 EEG, 1 EOG and 2 ECG channels per person at 250 Hz in BrainVision format. The data come from the study by Matiz et al. (2019) on spontaneous eye movements during focused-attention mindfulness meditation.",
-  "methods_description": "Two people were recorded simultaneously with a BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline between FP1, FP2 and Fz. The EOG electrode was placed above the right outer canthus and the ECG electrodes on the shoulders. Participants completed 7-minute eyes-closed blocks of FAM and IMW, each done side by side and in separate rooms, with order counterbalanced across pairs. Recorder software filters were 0.1 s (low cutoff) and 70 Hz (high cutoff).",
+  "description": "Raw EEG recordings from 24 participants performing focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW) with eyes closed. Participants were recorded in pairs with a shared 64-channel setup. Each recording contains 29 EEG, 1 EOG and 2 ECG channels sampled at 250 Hz. The data come from a study of spontaneous eye movements during focused-attention meditation.",
+  "methods_description": "Two people were recorded simultaneously with a BrainAmp MR amplifier and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions and a midline reference near Fz. Participants performed 7-minute eyes-closed blocks of FAM and IMW, each once side by side and once in separate rooms, with order counterbalanced across pairs. The EOG electrode was placed above the right outer canthus and the ECG electrodes on the shoulders. Data were sampled at 250 Hz and stored in BrainVision format.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,7 +16,12 @@
       "term": "EEG"
     },
     {
-      "term": "mindfulness meditation"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "mindfulness"
     },
     {
       "term": "focused attention"
@@ -25,17 +30,10 @@
       "term": "mind wandering"
     },
     {
-      "term": "Meditation",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+      "term": "eye movements"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "simultaneous dual recording"
+      "term": "hyperscanning"
     }
   ],
   "related_identifiers": [
@@ -72,5 +70,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "43a43a8f8d16043774a357f73bfc716ea601dc176c152562cf8671eb901a4b3f"
+  "source_hash": "d0b8358adf6b0e0004afe9bb316839ae467a3d35319adbfa65fb0a24275d1cec"
 }
