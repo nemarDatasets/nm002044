@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "Raw EEG recordings from 24 participants performing focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW) with eyes closed. Participants were recorded in pairs with a shared 64-channel setup. Each recording contains 29 EEG, 1 EOG and 2 ECG channels sampled at 250 Hz. The data come from a study of spontaneous eye movements during focused-attention meditation.",
-  "methods_description": "Two people were recorded simultaneously with a BrainAmp MR amplifier and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions and a midline reference near Fz. Participants performed 7-minute eyes-closed blocks of FAM and IMW, each once side by side and once in separate rooms, with order counterbalanced across pairs. The EOG electrode was placed above the right outer canthus and the ECG electrodes on the shoulders. Data were sampled at 250 Hz and stored in BrainVision format.",
+  "title": "EEG of Focused-Attention Mindfulness Meditation and Instructed Mind Wandering",
+  "description": "Raw EEG recordings from 24 participants performing focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs with a BrainAmp system (29 EEG, 1 EOG and 2 ECG channels at 250 Hz). The data derive from a study on spontaneous eye movements during focused-attention mindfulness meditation and were converted to BIDS from a GIN repository.",
+  "methods_description": "Two participants were recorded simultaneously with a 64-channel BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline between FP1, FP2 and Fz. EOG was placed above the right outer canthus and ECG on the shoulders. Each task (FAM and IMW) was performed in 7-minute eyes-closed blocks, once with the pair side by side and once in separate rooms, with order counterbalanced across pairs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,12 +16,10 @@
       "term": "EEG"
     },
     {
-      "term": "Meditation",
+      "term": "Mindfulness",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
-    },
-    {
-      "term": "mindfulness"
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     },
     {
       "term": "focused attention"
@@ -33,7 +31,9 @@
       "term": "eye movements"
     },
     {
-      "term": "hyperscanning"
+      "term": "Electrocardiography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004562"
     }
   ],
   "related_identifiers": [
@@ -70,5 +70,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "d0b8358adf6b0e0004afe9bb316839ae467a3d35319adbfa65fb0a24275d1cec"
+  "source_hash": "1271e4dcd626a4978bf6c4782e5848c2268f60137687e1fe5eeb1fc924a805e7"
 }
