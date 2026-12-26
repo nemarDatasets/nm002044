@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG of Focused-Attention Mindfulness Meditation and Instructed Mind Wandering",
-  "description": "Raw EEG recordings from 24 participants (12 simultaneously recorded pairs) performing focused-attention mindfulness meditation and instructed mind wandering. Data include 29 EEG channels, one EOG and two ECG channels sampled at 250 Hz in BrainVision format, with event markers from the original study. The dataset accompanies research on spontaneous eye movements during focused-attention mindfulness meditation.",
-  "methods_description": "Two people were recorded simultaneously with a BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline between FP1, FP2 and Fz. The EOG electrode was above the right outer canthus and ECG electrodes were on the shoulders. Participants did 7-minute eyes-closed blocks of focused-attention meditation (attending to breath sensations at the nose) and instructed mind wandering (recalling or imagining past or future events), each once side by side and once in separate rooms. Recorder software filters were 0.1 s low cutoff and 70 Hz high cutoff.",
+  "description": "Raw EEG recordings from 24 participants performing focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Data were recorded in pairs of simultaneously measured participants using a BrainAmp system (29 EEG, 1 EOG and 2 ECG channels at 250 Hz) and converted to BIDS from the original GIN repository. The dataset accompanies a study of spontaneous eye movements during focused-attention meditation.",
+  "methods_description": "Two participants were recorded simultaneously with a BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 plus extra 10/10 positions. The reference was on the midline near Fz, the EOG electrode was above the right outer canthus, and the ECG electrodes were on the shoulders. Sampling rate was 250 Hz. Participants did 7-minute eyes-closed blocks of FAM and IMW, with order counterbalanced across pairs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,20 +16,18 @@
       "term": "EEG"
     },
     {
-      "term": "Mindfulness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
-    },
-    {
       "term": "Meditation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "mind wandering"
+      "term": "mindfulness"
     },
     {
       "term": "focused attention"
+    },
+    {
+      "term": "mind wandering"
     },
     {
       "term": "eye movements"
@@ -67,7 +65,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "a810c686323051e9ba5b23ccbf4e6e482ee59e7243ddf9a3a8e9f1c51034f325"
+  "source_hash": "dd2ebaa0369969f1ddb8a4c8b2024e9567f51ed17328749480ef5b32ef5d8ed4"
 }
