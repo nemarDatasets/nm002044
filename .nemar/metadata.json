@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG of Focused-Attention Mindfulness Meditation and Instructed Mind Wandering",
-  "description": "Raw EEG recordings from 24 participants performing focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Data were recorded in pairs of simultaneously measured participants using a BrainAmp system (29 EEG, 1 EOG and 2 ECG channels at 250 Hz) and converted to BIDS from the original GIN repository. The dataset accompanies a study of spontaneous eye movements during focused-attention meditation.",
-  "methods_description": "Two participants were recorded simultaneously with a BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 plus extra 10/10 positions. The reference was on the midline near Fz, the EOG electrode was above the right outer canthus, and the ECG electrodes were on the shoulders. Sampling rate was 250 Hz. Participants did 7-minute eyes-closed blocks of FAM and IMW, with order counterbalanced across pairs.",
+  "description": "Raw EEG recordings from 24 participants performing focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs, giving 12 paired sessions with 29 EEG, 1 EOG and 2 ECG channels each, sampled at 250 Hz in BrainVision format. The data derive from a study of spontaneous eye movements during focused-attention mindfulness meditation and are converted to BIDS from the original acquisition files.",
+  "methods_description": "Two participants were recorded simultaneously with a 64-channel BrainAmp MR setup (Brain Products, BrainVision Recorder) and a BrainCap with 10/20 plus extra 10/10 positions. The reference was on the midline near Fz. EOG was placed above the right outer canthus and ECG on the shoulders. Each participant did 7-minute eyes-closed FAM and IMW blocks, side by side and in separate rooms, with order counterbalanced across pairs. The recorder applied 0.1 s low-cutoff and 70 Hz high-cutoff filters, and no further processing was applied in the conversion.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "mindfulness"
+      "term": "Mindfulness",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     },
     {
       "term": "focused attention"
@@ -56,7 +58,7 @@
     "eeg"
   ],
   "sizes": [
-    "2.40 GB (74 files)"
+    "1.20 GB (49 files)"
   ],
   "formats": [
     ".eeg",
@@ -68,5 +70,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "dd2ebaa0369969f1ddb8a4c8b2024e9567f51ed17328749480ef5b32ef5d8ed4"
+  "source_hash": "d979dc4707e12299a2e4d7e039296d21a64f04a4bec6cda4585f1021964ee652"
 }
