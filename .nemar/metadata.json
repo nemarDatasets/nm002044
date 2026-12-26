@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "EEG_FAMvs.IMW: EEG recordings during performance of focused attention mindfulness meditation and instructed mind wandering",
-  "description": "Raw EEG recordings from 24 experienced mindfulness meditators performing focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Data were recorded in pairs with a shared 64-channel setup and split into individual recordings of 29 EEG, 1 EOG and 2 ECG channels at 250 Hz in BrainVision format. The data come from a study of spontaneous eye movements during focused-attention mindfulness meditation.",
-  "methods_description": "Two participants were recorded simultaneously with a BrainAmp MR amplifier and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline near Fz, EOG was placed by the right outer canthus, and ECG electrodes were on the shoulders. Participants performed 7-minute eyes-closed blocks of FAM and IMW, side by side and in separate rooms, with order counterbalanced across pairs.",
+  "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
+  "description": "Raw EEG recordings from 24 participants who performed focused-attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs with a shared 64-channel setup, yielding 29 EEG, 1 EOG and 2 ECG channels per person at 250 Hz in BrainVision format. The data come from the study by Matiz et al. (2019) on spontaneous eye movements during focused-attention mindfulness meditation.",
+  "methods_description": "Two people were recorded simultaneously with a BrainAmp MR amplifier (Brain Products) and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline between FP1, FP2 and Fz. The EOG electrode was placed above the right outer canthus and the ECG electrodes on the shoulders. Participants completed 7-minute eyes-closed blocks of FAM and IMW, each done side by side and in separate rooms, with order counterbalanced across pairs. Recorder software filters were 0.1 s (low cutoff) and 70 Hz (high cutoff).",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -16,9 +16,13 @@
       "term": "EEG"
     },
     {
-      "term": "Mindfulness",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
+      "term": "mindfulness meditation"
+    },
+    {
+      "term": "focused attention"
+    },
+    {
+      "term": "mind wandering"
     },
     {
       "term": "Meditation",
@@ -26,13 +30,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
     },
     {
-      "term": "focused attention meditation"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "mind wandering"
-    },
-    {
-      "term": "eye movements"
+      "term": "simultaneous dual recording"
     }
   ],
   "related_identifiers": [
@@ -69,5 +72,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "efe4550dd3b8862b5b8246727142ff94f089f1c834487a1d428f67e746ce4840"
+  "source_hash": "43a43a8f8d16043774a357f73bfc716ea601dc176c152562cf8671eb901a4b3f"
 }
