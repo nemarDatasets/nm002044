@@ -18,7 +18,7 @@ The task label `FAMIMW` covers both tasks, because each recording runs through t
 
 ## Events
 
-`*_events.tsv` holds the upstream markers. `New Segment/` marks where recording resumed after a pause. `Comment/...` entries are short notes typed by the operator, kept exactly as upstream, including spelling variants such as `mfn`, `mnf` and `mns`. Upstream provides no key for these notes, so they are not translated into conditions here. Some of them, such as `musica` and `mtt noise`, refer to blocks the paper does not describe. The `value` codes were assigned during conversion and are listed in `*_events.json`.
+`*_events.tsv` holds the upstream markers except the opening `New Segment` marker at the first sample of each file, which marks only the start of the recording and stays in the `.vmrk` file. `New Segment/` marks where recording resumed after a pause; the pauses themselves are not in the signal, so time runs on without a gap. `Comment/...` entries are short notes typed by the operator, kept as upstream, including spelling variants such as `mfn`, `mnf` and `mns`; only trailing spaces are trimmed in the event tables. Upstream provides no key for these notes, so they are not translated into conditions here. Some of them, such as `musica` and `mtt noise`, refer to blocks the paper does not describe. The `value` codes were assigned during conversion and are listed in `*_events.json`.
 
 ## Acquisition
 
@@ -29,7 +29,7 @@ BrainAmp MR amplifier (Brain Products) with BrainVision Recorder, a BrainCap wit
 - The paper reports 32 participants in 16 pairs. The upstream repository holds recordings for 12 pairs, and all 12 are converted here.
 - Upstream also has a table with age and meditation practice per pair member, and derived eye-movement power spectra in MATLAB files. They are not included. The table does not say which pair member belongs to which channel set, so the age column in `participants.tsv` is `n/a`.
 - Channel `status` is `n/a`: the paper mentions a few faulty channels but upstream does not list them. Some channels hold a constant value for stretches of 10 s or more; the longest case is `Ekg2` in `sub-14`, for about 13.5 minutes between 1660 s and 2470 s.
-- Acquisition dates and clock times are removed from the headers, markers and scans files.
+- Acquisition dates and clock times are removed from the headers, markers and scans files in this version.
 
 ## Source
 

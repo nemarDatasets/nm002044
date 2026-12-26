@@ -1,3 +1,6 @@
+1.1.2	2026-12-26
+  - README: stated that the event tables leave out the opening New Segment marker of each file and trim trailing spaces from operator notes, and that pauses are not represented in the signal. No data files changed.
+
 1.1.1	2026-12-26
   - Corrected Authors to Alessio Matiz, the only creator shown by the upstream repository. Two names listed earlier had no support in the repository or the paper and were removed.
   - Corrected RecordingDuration in the 24 EEG sidecars, which was one sample (0.004 s) short.
