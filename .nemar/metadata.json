@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW (Matiz et al., 2019)",
-  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) versus instructed mind wandering (IMW), based on the upstream GIN release of Matiz et al. (2019). The dataset contains 12 dual-participant recordings, each with 64 channels (32 per person) sampled at 250 Hz, covering 24 participants. Event markers from the original acquisition are included.",
-  "methods_description": "Simultaneous EEG was recorded from pairs of participants, with 32 channels per person, at a 250 Hz sampling rate. Upstream marker comments are retained in the events files, and the BIDS task label is 'rest'.",
+  "description": "EEG recordings from a study of focused-attention mindfulness meditation (FAM) versus instructed mind wandering (IMW), based on the upstream GIN release of Matiz et al. (2019). Twelve pair recordings contain simultaneous 64-channel EEG (32 channels per person) from 24 participants, sampled at 250 Hz. Event markers from the original acquisition are provided in the events files.",
+  "methods_description": "Each recording captured two participants simultaneously, with 32 channels per person (64 channels total) at 250 Hz. Participants performed focused-attention meditation and instructed mind wandering, and upstream marker comments are stored in the events files. The BIDS task label is 'rest'.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,20 +21,18 @@
       "term": "mindfulness meditation"
     },
     {
+      "term": "mind wandering"
+    },
+    {
       "term": "focused attention"
     },
     {
-      "term": "mind wandering"
+      "term": "eye movements"
     },
     {
       "term": "Meditation",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -76,5 +74,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "33eb2b752151b0906f62177e8d33abe5626c0eef5fc2c1088adc004e4cb80dfe"
+  "source_hash": "59fa0caad3b5307670432e87ec4d3741130c640580fad95663e9277621acaac5"
 }
