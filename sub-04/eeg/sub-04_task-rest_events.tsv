@@ -1,18 +1,18 @@
 onset	duration	trial_type	value	sample
-1.98	0.004	Comment/mtt sep	7	495
-412.44	0.004	New Segment/	9	103110
-414.42	0.004	Comment/mns sep	2	103605
-824.64	0.004	New Segment/	9	206160
-826.06	0.004	Comment/mtt	4	206515
-1237.08	0.004	New Segment/	9	309270
-1247.92	0.004	New Segment/	9	311980
-1249.48	0.004	Comment/mns	1	312370
-1662.72	0.004	New Segment/	9	415680
-1665.12	0.004	Comment/mtt r sep	6	416280
-2077.18	0.004	New Segment/	9	519295
-2079.16	0.004	Comment/musica sep	8	519790
-2489.84	0.004	New Segment/	9	622460
-2494.74	0.004	New Segment/	9	623685
-2496.56	0.004	Comment/mtt r	5	624140
-2908.08	0.004	New Segment/	9	727020
-2909.46	0.004	Comment/msc	3	727365
+1.98	0.004	Comment/mtt sep	20	495
+412.44	0.004	New Segment/	23	103110
+414.42	0.004	Comment/mns sep	11	103605
+824.64	0.004	New Segment/	23	206160
+826.06	0.004	Comment/mtt	15	206515
+1237.08	0.004	New Segment/	23	309270
+1247.92	0.004	New Segment/	23	311980
+1249.48	0.004	Comment/mns	10	312370
+1662.72	0.004	New Segment/	23	415680
+1665.12	0.004	Comment/mtt r sep	19	416280
+2077.18	0.004	New Segment/	23	519295
+2079.16	0.004	Comment/musica sep	22	519790
+2489.84	0.004	New Segment/	23	622460
+2494.74	0.004	New Segment/	23	623685
+2496.56	0.004	Comment/mtt r	17	624140
+2908.08	0.004	New Segment/	23	727020
+2909.46	0.004	Comment/msc	12	727365

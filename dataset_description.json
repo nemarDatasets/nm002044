@@ -16,7 +16,7 @@
   ],
   "License": "CC0-1.0",
   "EthicsApprovals": [
-    "Participants gave written, informed consent to participate in the research. The study was performed in accordance with the 1964 Declaration of Helsinki and its procedures were approved by the Ethics Committee of Azienda Ospedaliera Universitaria “Santa Maria della Misericordia” in Udine."
+    "Participants gave written, informed consent to participate in the research. The study was performed in accordance with the 1964 Declaration of Helsinki and its procedures were approved by the Ethics Committee of Azienda Ospedaliera Universitaria \u201cSanta Maria della Misericordia\u201d in Udine."
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1371/journal.pone.0210862"
@@ -29,5 +29,5 @@
       "Version": "1.0"
     }
   ],
-  "Version": "1.0.3"
+  "Version": "1.0.4"
 }

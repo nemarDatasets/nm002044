@@ -1,3 +1,6 @@
+1.0.4 2026-12-26
+  - Standardized *_events.tsv numeric value codes globally across all subjects (23 unique trial_type labels, eliminating per-file numbering conflicts).
+
 1.0.3	2026-12-23
   - README: disclosed that each recording holds two participants; EthicsApprovals replaced with the exact quote from the paper.
 
