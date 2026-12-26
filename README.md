@@ -38,7 +38,7 @@ The 24 recordings in this release omit acquisition dates and clock times from Br
 
 ## Source
 
-Upstream repository at https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`. The full author list of the study is in the paper. The source title is `EEG_FAMvs.IMW`. The author and year in the heading refer to the paper.
+Upstream repository at https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`. The full author list of the study is in the paper. The source title is `EEG_FAMvs.IMW`. The heading expands the two task abbreviations using the study protocol.
 
 ## Ethics
 
