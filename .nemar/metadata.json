@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "EEG_FAMvs.IMW: EEG recordings during performance of focused attention mindfulness meditation and instructed mind wandering",
-  "description": "Raw EEG recordings from 24 experienced mindfulness meditators performing focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs with a shared 64-channel setup, and each file was split into two single-person recordings (29 EEG, 1 EOG, 2 ECG channels at 250 Hz). The data derive from a study of spontaneous eye movements during focused-attention mindfulness meditation.",
-  "methods_description": "Two participants were recorded simultaneously with a BrainAmp MR amplifier and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions. The reference was on the midline near Fz, EOG was placed above the right outer canthus, and ECG electrodes were on the shoulders. Participants performed 7-minute eyes-closed blocks of FAM and IMW, side by side or in separate rooms, with order counterbalanced across pairs.",
+  "description": "Raw EEG recordings from 24 experienced mindfulness meditators performing focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). Participants were recorded in pairs with a 64-channel setup, and each recording was split into two single-person files containing 29 EEG, 1 EOG and 2 ECG channels sampled at 250 Hz. The data derive from a study of spontaneous eye movements during focused-attention meditation.",
+  "methods_description": "Two participants were recorded simultaneously with a BrainAmp MR amplifier and BrainVision Recorder, using a BrainCap with 10/20 and extra 10/10 positions and a midline reference near Fz. EOG was placed above the right outer canthus and ECG on the shoulders. Participants performed 7-minute eyes-closed blocks of FAM and IMW, each done side by side and in separate rooms, with order counterbalanced across pairs.",
   "license": "CC0-1.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,20 +20,21 @@
     {
       "term": "Mindfulness",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D064866"
     },
     {
-      "term": "focused attention"
+      "term": "Meditation",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019122"
+    },
+    {
+      "term": "focused attention meditation"
     },
     {
       "term": "mind wandering"
     },
     {
       "term": "eye movements"
-    },
-    {
-      "term": "meditators"
     }
   ],
   "related_identifiers": [
@@ -70,5 +71,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "52daadf0db9840ab4a509de6fef1e2183e55b1f8c8d4eeb05f8695a8710dc2df"
+  "source_hash": "c70fd6cb98d511af342a949b6ecc3d7d5d26f6891fefe93b87913f38bc6bee7c"
 }
