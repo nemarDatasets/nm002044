@@ -1,5 +1,5 @@
 {
-  "Name": "EEG_FAMvs.IMW: EEG recordings during performance of focused attention mindfulness meditation and instructed mind wandering",
+  "Name": "EEG_FAMvs.IMW (Matiz et al., 2019)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -26,5 +26,5 @@
       "Version": "5811bd271107a84553f5b6977d630419594f9d36"
     }
   ],
-  "Version": "1.1.2"
+  "Version": "1.1.3"
 }

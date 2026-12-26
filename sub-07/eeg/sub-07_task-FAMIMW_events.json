@@ -8,7 +8,7 @@
         "Units": "s"
     },
     "sample": {
-        "Description": "The event onset time in number of sampling points.First sample is 0."
+        "Description": "The event onset time in number of sampling points. First sample is 0."
     },
     "value": {
         "Description": "Numeric code assigned during BIDS conversion, one code per distinct trial_type string across the dataset. These are not hardware trigger codes.",
@@ -39,6 +39,6 @@
         }
     },
     "trial_type": {
-        "Description": "BrainVision marker type and text, joined by a slash and otherwise unchanged. \"Comment\" entries are notes typed by the operator; \"New Segment\" marks the point where recording was resumed after a pause."
+        "Description": "BrainVision marker type and text, joined by a slash with trailing spaces removed from the marker text. \"Comment\" entries are notes typed by the operator; \"New Segment\" marks the point where recording was resumed after a pause."
     }
 }

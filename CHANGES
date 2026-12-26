@@ -1,3 +1,7 @@
+1.1.3	2026-12-26
+  - Aligned the title with the GIN repository name and study citation. Documented the 12 paired source recordings, channel counts, omitted files and checksum comparison.
+  - Corrected the event sidecars to describe trimming of operator notes and refreshed the NeuralReport summary.
+
 1.1.2	2026-12-26
   - README: stated that the event tables leave out the opening New Segment marker of each file and trim trailing spaces from operator notes, and that pauses are not represented in the signal. No data files changed.
 

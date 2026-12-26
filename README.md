@@ -1,16 +1,18 @@
-# EEG_FAMvs.IMW: EEG recordings during performance of focused attention mindfulness meditation and instructed mind wandering
+# EEG_FAMvs.IMW (Matiz et al., 2019)
 
-Raw EEG from 24 experienced mindfulness meditators who did focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). The data come from the study by Matiz et al. (2019), "Spontaneous eye movements during focused-attention mindfulness meditation", https://doi.org/10.1371/journal.pone.0210862.
+This raw EEG dataset covers 24 participants who performed focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). The data come from the study by Matiz et al. (2019), "Spontaneous eye movements during focused-attention mindfulness meditation", https://doi.org/10.1371/journal.pone.0210862.
 
 ## Contents
 
-- 24 subjects, 24 recordings, one continuous recording per subject, no sessions.
+- 24 subjects, 24 recordings, one recording per subject without BIDS session labels.
 - 32 channels per subject at 250 Hz: 29 EEG, 1 EOG and 2 ECG, in BrainVision format.
 - 11.16 hours of acquisition. Two people were recorded at a time, so the 24 recordings add up to 22.32 hours of single-person data.
 
 ## Paired recordings
 
-The authors recorded two people simultaneously with one 64-channel setup, and each upstream file holds both. Here each file is split into its two members, so one `sub-` label is one person. `sub-01` to `sub-12` have the channels that carry no suffix upstream, and `sub-13` to `sub-24` have the channels whose upstream names end in `b` (the suffix is dropped here). Partners are `sub-NN` and `sub-(NN+12)`: `sub-01` was recorded with `sub-13`, `sub-02` with `sub-14`, and so on. Partners share the same time axis and the same events. The split only separates channels; the 16-bit sample values are unchanged.
+The authors recorded two people simultaneously with one 64-channel setup. Each source file contains two sets of 32 channels, distinguished by a trailing `b` on the second set. Each BIDS recording contains one set with the suffix removed where applicable. The two people in a pair share a time axis and events. Recombining the two sets of 16-bit samples reproduces the source EEG checksum for all 12 pairs.
+
+The paper describes a 31-electrode EEG cap. Each deposited channel set contains 29 EEG signals, one EOG signal and two ECG signals. The channel tables describe the signals present in the files. The paper describes additional offline filtering, average referencing and independent component analysis for its statistical analyses. This conversion uses the original acquisition files.
 
 ## Task
 
@@ -18,7 +20,7 @@ The task label `FAMIMW` covers both tasks, because each recording runs through t
 
 ## Events
 
-`*_events.tsv` holds the upstream markers except the opening `New Segment` marker at the first sample of each file, which marks only the start of the recording and stays in the `.vmrk` file. `New Segment/` marks where recording resumed after a pause; the pauses themselves are not in the signal, so time runs on without a gap. `Comment/...` entries are short notes typed by the operator, kept as upstream, including spelling variants such as `mfn`, `mnf` and `mns`; only trailing spaces are trimmed in the event tables. Upstream provides no key for these notes, so they are not translated into conditions here. Some of them, such as `musica` and `mtt noise`, refer to blocks the paper does not describe. The `value` codes were assigned during conversion and are listed in `*_events.json`.
+The 24 event tables contain 370 rows in total, counting shared events once per participant. Each `*_events.tsv` holds the upstream markers except the opening `New Segment` marker at the first sample of each file, which marks only the start of the recording and stays in the `.vmrk` file. `New Segment/` marks where recording resumed after a pause. The pauses themselves are not in the signal, so time runs on without a gap. `Comment/...` entries are short notes typed by the operator, kept as upstream, including spelling variants such as `mfn`, `mnf` and `mns`. Only trailing spaces are trimmed in the event tables. Upstream provides no key for these notes, so they are not translated into conditions here. The paper does not define labels such as `musica` and `mtt noise`. The `value` codes were assigned during conversion and are listed in `*_events.json`.
 
 ## Acquisition
 
@@ -26,14 +28,14 @@ BrainAmp MR amplifier (Brain Products) with BrainVision Recorder, a BrainCap wit
 
 ## What is not included
 
-- The paper reports 32 participants in 16 pairs. The upstream repository holds recordings for 12 pairs, and all 12 are converted here.
-- Upstream also has a table with age and meditation practice per pair member, and derived eye-movement power spectra in MATLAB files. They are not included. The table does not say which pair member belongs to which channel set, so the age column in `participants.tsv` is `n/a`.
-- Channel `status` is `n/a`: the paper mentions a few faulty channels but upstream does not list them. Some channels hold a constant value for stretches of 10 s or more; the longest case is `Ekg2` in `sub-14`, for about 13.5 minutes between 1660 s and 2470 s.
+- The paper and the GIN README describe 32 participants. The pinned GIN tree contains 12 paired recordings covering 24 people. All 12 are included. The other four pairs have no recording files in that tree.
+- The conversion excludes one CSV table of participant characteristics, six MATLAB spectral analysis files and 24 auxiliary files (12 `.ehst2` and 12 `.hfinf2`). The table does not say which pair member belongs to which channel set, so the age column in `participants.tsv` is `n/a`.
+- Channel `status` is `n/a`: the paper mentions a few faulty channels but upstream does not list them. Some channels hold a constant value for stretches of 10 s or more. The longest case is `Ekg2` in `sub-14`, for about 13.7 minutes from 1652 s to 2473 s.
 - Acquisition dates and clock times are removed from the headers, markers and scans files in this version.
 
 ## Source
 
-Upstream repository: https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`; the full author list of the study is in the paper. The first part of the dataset title is the upstream repository name and the rest is taken from its description.
+Upstream repository at https://gin.g-node.org/muec79/EEG_FAMvs.IMW, converted from commit `5811bd271107a84553f5b6977d630419594f9d36`. The repository belongs to Alessio Matiz, first author of the paper, who made all of its file uploads. It names no other creators, so this is the only name in `Authors`. The full author list of the study is in the paper. The source title is `EEG_FAMvs.IMW`. The author and year in the heading refer to the paper.
 
 ## Ethics
 

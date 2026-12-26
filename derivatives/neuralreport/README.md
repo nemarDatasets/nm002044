@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `EEG_FAMvs.IMW: EEG recordings during performance of focused attention mindfulness meditation and instructed mind wandering`.
+Automated signal quality and feasibility summary for `EEG_FAMvs.IMW (Matiz et al., 2019)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG
