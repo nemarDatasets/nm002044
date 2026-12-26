@@ -1,5 +1,5 @@
 {
-  "Name": "EEG_FAMvs.IMW (Matiz et al., 2019)",
+  "Name": "EEG of Focused-Attention Mindfulness Meditation and Instructed Mind Wandering",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "Authors": [
@@ -17,7 +17,8 @@
     "Participants gave written, informed consent to participate in the research. The study was performed in accordance with the 1964 Declaration of Helsinki and its procedures were approved by the Ethics Committee of Azienda Ospedaliera Universitaria “Santa Maria della Misericordia” in Udine."
   ],
   "ReferencesAndLinks": [
-    "https://doi.org/10.1371/journal.pone.0210862"
+    "https://doi.org/10.1371/journal.pone.0210862",
+    "https://gin.g-node.org/muec79/EEG_FAMvs.IMW/raw/master/LICENSE"
   ],
   "HowToAcknowledge": "Please cite Matiz et al. (2019): https://doi.org/10.1371/journal.pone.0210862",
   "SourceDatasets": [
@@ -26,5 +27,5 @@
       "Version": "5811bd271107a84553f5b6977d630419594f9d36"
     }
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

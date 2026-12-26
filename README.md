@@ -1,4 +1,4 @@
-# EEG_FAMvs.IMW (Matiz et al., 2019)
+# EEG of Focused-Attention Mindfulness Meditation and Instructed Mind Wandering
 
 This raw EEG dataset covers 24 participants who performed focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW). The data come from the study by Matiz et al. (2019), "Spontaneous eye movements during focused-attention mindfulness meditation", https://doi.org/10.1371/journal.pone.0210862.
 
