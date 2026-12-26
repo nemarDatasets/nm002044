@@ -1,4 +1,11 @@
-1.0.4 2026-12-26
+1.1.0	2026-12-26
+  - Split the 12 two-person recordings into 24 single-person subjects. Sample values are unchanged.
+  - Typed the EOG and ECG channels correctly and added reference, amplifier, cap, line frequency and filter details to the EEG sidecars.
+  - Replaced the task label rest with FAMIMW, after the two tasks described in the paper.
+  - Made the dataset title descriptive and removed a source DOI that does not resolve; the source is now cited by repository URL and commit.
+  - Set channel status to n/a, removed clock times from the BrainVision headers, and rewrote the README.
+
+1.0.4	2026-12-26
   - Standardized *_events.tsv numeric value codes globally across all subjects (23 unique trial_type labels, eliminating per-file numbering conflicts).
 
 1.0.3	2026-12-23

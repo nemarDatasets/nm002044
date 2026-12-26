@@ -1,0 +1,18 @@
+onset	duration	trial_type	value	sample
+1.72	0.004	Comment/mtt sep	20	430
+413.44	0.004	New Segment/	23	103360
+418.1	0.004	Comment/mns sep	11	104525
+430.24	0.004	New Segment/	23	107560
+434.62	0.004	Comment/mns sep	11	108655
+846.38	0.004	New Segment/	23	211595
+849.42	0.004	Comment/mtt	15	212355
+1258.76	0.004	New Segment/	23	314690
+1260.74	0.004	Comment/mns	10	315185
+1670.62	0.004	New Segment/	23	417655
+1672.8	0.004	Comment/mtt noise	16	418200
+2083.34	0.004	New Segment/	23	520835
+2085.22	0.004	Comment/msc r sep	13	521305
+2495.68	0.004	New Segment/	23	623920
+2496.94	0.004	Comment/mtt r	17	624235
+2907.7	0.004	New Segment/	23	726925
+2909.44	0.004	Comment/msc	12	727360

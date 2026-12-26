@@ -1,0 +1,28 @@
+{
+    "TaskName": "FAMIMW",
+    "Manufacturer": "Brain Products",
+    "PowerLineFrequency": 50,
+    "SamplingFrequency": 250.0,
+    "SoftwareFilters": {
+        "BrainVision Recorder software filters": {
+            "LowCutoff_s": 0.1,
+            "HighCutoff_Hz": 70,
+            "Notch": "Off"
+        }
+    },
+    "RecordingDuration": 3322.976,
+    "RecordingType": "continuous",
+    "EEGReference": "Electrode on the midline between FP1, FP2 and Fz, 2 cm from Fz",
+    "EEGGround": "n/a",
+    "EEGPlacementScheme": "10/20 system with additional electrodes from the 10/10 system",
+    "EEGChannelCount": 29,
+    "EOGChannelCount": 1,
+    "ECGChannelCount": 2,
+    "EMGChannelCount": 0,
+    "MiscChannelCount": 0,
+    "TriggerChannelCount": 0,
+    "TaskDescription": "Focused attention mindfulness meditation (FAM) and instructed mind wandering (IMW), each done with the two members of a pair in the same room and in separate rooms.",
+    "Instructions": "FAM: attend to the sensations of the air going in and out of the nose. IMW: remember or imagine past or future events. Participants sat still with eyes closed.",
+    "ManufacturersModelName": "BrainAmp MR",
+    "CapManufacturersModelName": "BrainCap"
+}

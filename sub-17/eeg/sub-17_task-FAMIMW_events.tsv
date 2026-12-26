@@ -1,0 +1,15 @@
+onset	duration	trial_type	value	sample
+1.36	0.004	Comment/mfn	4	340
+412.46	0.004	New Segment/	23	103115
+414.66	0.004	Comment/mtt	15	103665
+824.64	0.004	New Segment/	23	206160
+826.62	0.004	Comment/mfn sep	5	206655
+1241.56	0.004	New Segment/	23	310390
+1243.7	0.004	Comment/mtt sep	20	310925
+1655.44	0.004	New Segment/	23	413860
+1657.48	0.004	Comment/msc	12	414370
+2068.88	0.004	New Segment/	23	517220
+2070.06	0.004	Comment/mtt r	17	517515
+2481.22	0.004	New Segment/	23	620305
+2483.2	0.004	Comment/msc sep	14	620800
+2895.46	0.004	New Segment/	23	723865

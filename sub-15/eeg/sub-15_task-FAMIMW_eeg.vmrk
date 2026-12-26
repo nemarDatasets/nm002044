@@ -1,0 +1,29 @@
+Brain Vision Data Exchange Marker File, Version 1.0
+
+[Common Infos]
+Codepage=UTF-8
+DataFile=sub-15_task-FAMIMW_eeg.eeg
+
+[Marker Infos]
+; Each entry: Mk<Marker number>=<Type>,<Description>,<Position in data points>,
+; <Size in data points>, <Channel number (0 = marker is related to all channels)>
+; Fields are delimited by commas, some fields might be omitted (empty).
+; Commas in type or description text are coded as "\1".
+Mk1=New Segment,,1,1,0
+Mk2=Comment,mtt sep,431,1,0
+Mk3=New Segment,,103361,1,0
+Mk4=Comment,mns sep,104526,1,0
+Mk5=New Segment,,107561,1,0
+Mk6=Comment,mns sep,108656,1,0
+Mk7=New Segment,,211596,1,0
+Mk8=Comment,mtt,212356,1,0
+Mk9=New Segment,,314691,1,0
+Mk10=Comment,mns,315186,1,0
+Mk11=New Segment,,417656,1,0
+Mk12=Comment,mtt noise,418201,1,0
+Mk13=New Segment,,520836,1,0
+Mk14=Comment,msc r sep,521306,1,0
+Mk15=New Segment,,623921,1,0
+Mk16=Comment,mtt r ,624236,1,0
+Mk17=New Segment,,726926,1,0
+Mk18=Comment,msc,727361,1,0
