@@ -31,7 +31,10 @@ BrainAmp MR amplifier (Brain Products) with BrainVision Recorder, a BrainCap wit
 - The paper and the GIN README describe 32 participants. The pinned GIN tree contains 12 paired recordings covering 24 people. All 12 are included. The other four pairs have no recording files in that tree.
 - The conversion excludes one CSV table of participant characteristics, six MATLAB spectral analysis files and 24 auxiliary files (12 `.ehst2` and 12 `.hfinf2`). The table does not say which pair member belongs to which channel set, so the age column in `participants.tsv` is `n/a`.
 - Channel `status` is `n/a`: the paper mentions a few faulty channels but upstream does not list them. Some channels hold a constant value for stretches of 10 s or more. The longest case is `Ekg2` in `sub-14`, for about 13.7 minutes from 1652 s to 2473 s.
-- Acquisition dates and clock times are removed from the headers, markers and scans files in this version.
+
+## Privacy
+
+The 24 recordings in this release omit acquisition dates and clock times from BrainVision headers, marker files and scan tables. Two earlier Git commits retain the same 12 original marker files with 103 acquisition timestamps in total across those files.
 
 ## Source
 

@@ -1,36 +1,41 @@
-1.1.3	2026-12-26
-  - Aligned the title with the GIN repository name and study citation. Documented the 12 paired source recordings, channel counts, omitted files and checksum comparison.
-  - Corrected the event sidecars to describe trimming of operator notes and refreshed the NeuralReport summary.
+1.0.0	2026-12-26
+  - Prepared the initial release from GIN commit 5811bd271107a84553f5b6977d630419594f9d36. The 12 paired recordings yield 24 individual BrainVision recordings.
+  - Aligned the release number in dataset_description.json and CHANGES and refreshed the quality report.
+  - The entries below document private drafts. Their numbers refer to preparation steps before the first release.
 
-1.1.2	2026-12-26
-  - README: stated that the event tables leave out the opening New Segment marker of each file and trim trailing spaces from operator notes, and that pauses are not represented in the signal. No data files changed.
+  - Private draft 1.1.3 (2026-12-26)
+    - Aligned the title with the GIN repository name and study citation. Documented the 12 paired source recordings, channel counts, omitted files and checksum comparison.
+    - Corrected the event sidecars to describe trimming of operator notes and refreshed the NeuralReport summary.
 
-1.1.1	2026-12-26
-  - Corrected Authors to Alessio Matiz, the only creator shown by the upstream repository. Two names listed earlier had no support in the repository or the paper and were removed.
-  - Corrected RecordingDuration in the 24 EEG sidecars, which was one sample (0.004 s) short.
-  - Removed a source DOI that does not resolve from the 1.0.0 entry below.
+  - Private draft 1.1.2 (2026-12-26)
+    - README: stated that the event tables leave out the opening New Segment marker of each file and trim trailing spaces from operator notes, and that pauses are not represented in the signal. No data files changed.
 
-1.1.0	2026-12-26
-  - Split the 12 two-person recordings into 24 single-person subjects. Sample values are unchanged.
-  - Typed the EOG and ECG channels correctly and added reference, amplifier, cap, line frequency and filter details to the EEG sidecars.
-  - Replaced the task label rest with FAMIMW, after the two tasks described in the paper.
-  - Made the dataset title descriptive and removed a source DOI that does not resolve; the source is now cited by repository URL and commit.
-  - Set channel status to n/a, removed clock times from the BrainVision headers, and rewrote the README.
+  - Private draft 1.1.1 (2026-12-26)
+    - Corrected Authors to Alessio Matiz, the only creator shown by the upstream repository. Two names listed earlier had no support in the repository or the paper and were removed.
+    - Corrected RecordingDuration in the 24 EEG sidecars, which was one sample (0.004 s) short.
+    - Removed a source DOI that does not resolve from the 1.0.0 entry below.
 
-1.0.4	2026-12-26
-  - Standardized *_events.tsv numeric value codes globally across all subjects (23 unique trial_type labels, eliminating per-file numbering conflicts).
+  - Private draft 1.1.0 (2026-12-26)
+    - Split the 12 two-person recordings into 24 single-person subjects. Sample values are unchanged.
+    - Typed the EOG and ECG channels correctly and added reference, amplifier, cap, line frequency and filter details to the EEG sidecars.
+    - Replaced the task label rest with FAMIMW, after the two tasks described in the paper.
+    - Made the dataset title descriptive and removed a source DOI that does not resolve; the source is now cited by repository URL and commit.
+    - Set channel status to n/a, removed clock times from the BrainVision headers, and rewrote the README.
 
-1.0.3	2026-12-23
-  - README: disclosed that each recording holds two participants; EthicsApprovals replaced with the exact quote from the paper.
+  - Private draft 1.0.4 (2026-12-26)
+    - Standardized *_events.tsv numeric value codes globally across all subjects (23 unique trial_type labels, eliminating per-file numbering conflicts).
 
-1.0.2	2026-12-21
-  - Formatted EthicsApprovals as a BIDS array in dataset_description.json and bumped Version.
+  - Private draft 1.0.3 (2026-12-23)
+    - README: disclosed that each recording holds two participants; EthicsApprovals replaced with the exact quote from the paper.
 
-1.0.1	2026-12-20
-  - Expanded the dataset title with the primary-paper citation, added the institutional ethics approval, and added the Matiz et al. (2019) DOI to ReferencesAndLinks and HowToAcknowledge.
-  - Bumped the dataset version to 1.0.1 and documented the 12-recording/12-subject upstream scope in README.md.
-  - Removed recording date/timestamp fields from all 12 BrainVision .vmrk New Segment markers; all *_scans.tsv acq_time values remain n/a.
-  - Added the byte-exact official NEMAR CC0-1.0 LICENSE and reconciled the README and directory layout.
+  - Private draft 1.0.2 (2026-12-21)
+    - Formatted EthicsApprovals as a BIDS array in dataset_description.json and bumped Version.
 
-1.0.0	2026-12-17
-  - Initial BIDS conversion from https://gin.g-node.org/muec79/EEG_FAMvs.IMW.
+  - Private draft 1.0.1 (2026-12-20)
+    - Expanded the dataset title with the primary-paper citation, added the institutional ethics approval, and added the Matiz et al. (2019) DOI to ReferencesAndLinks and HowToAcknowledge.
+    - Bumped the dataset version to 1.0.1 and documented the 12-recording/12-subject upstream scope in README.md.
+    - Removed recording date/timestamp fields from all 12 BrainVision .vmrk New Segment markers; all *_scans.tsv acq_time values remain n/a.
+    - Added the byte-exact official NEMAR CC0-1.0 LICENSE and reconciled the README and directory layout.
+
+  - Private draft 1.0.0 (2026-12-17)
+    - Initial BIDS conversion from https://gin.g-node.org/muec79/EEG_FAMvs.IMW.
